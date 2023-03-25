@@ -15,10 +15,16 @@
 
 
 # Work Packages and Schedule
-| Day | Deadline| Process | Data Used | Software | Estimated Time | Status |
-| --------|---------|---------|---------|---------|---------|---------|
-| 23/03 | 23/03 | Seminar | - | - | - | 2h | Completed |
-| 25/03 | 29/03 | Write Project Plan| - | - | - | 5h | On-going|
+| Day    | Deadline | Process               | Data Used                      | Software          | Estimated Time | Status    |
+| ------ | -------- | --------------------- | ------------------------------| ------------------| -------------- | --------- |
+| 23/03  | 23/03    | Seminar               | -                              | -                 | 2h             | Completed |
+| 25/03  | 29/03    | Write Project Plan    | -                              | -                 | 5h             | On-going  |
+| 28/03  | -        | Read Quality Control  | ?                              | FastQC            | 10min          | Pending   |
+| 30/03  | -        | Reads Preprocessing   | ?                              | Trimmomatic       | 50min          | Pending   |
+| 4/04   | -        | DNA Assembly          | ?                              | Spades & Canu     | 6.5h           | Pedings   |
+| 7/04   | -        | Assembly Evaluation   | Data from the Assembles done  | Quast             | 15min          | Pending   |
+| 10/05  | 17/05    | Prepare Slide Show for Presentation | All data | Google Slides     | 3h             | Pending   |
+
 
 
 # Data management plan
