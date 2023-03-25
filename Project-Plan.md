@@ -24,9 +24,8 @@
 | 14/04  | -        | Aligner                 | ?                                 | BWA            | 45min          | pending  |
 | 18/04  | -        | Differential Expression | ?                                 | Htseq          | 7h             | Pending  |
 | 24/04  | -        | Differential Expression | ?                                 | Deseq2         | unknown        | Pending  |
-| 30/04  | -        | Work on Github          | -                                 | Github         | 10h            | On-going |
+| 30/04  | 17/05    | Work on Github          | -                                 | Github         | 10h            | On-going |
 | 10/05  | 17/05    | Prepare Slide Show      | All data                          | Google Slides  | 3h             | Pending  |
-
 
 
 
