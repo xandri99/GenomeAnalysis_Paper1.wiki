@@ -28,5 +28,66 @@
 | 10/05  | 17/05    | Prepare Slide Show      | All data                          | Google Slides  | 3h             | Pending  |
 
 
+sosmosmosm
+
+
+             +-----------------+        
+             |     Seminar     |        
+             +-----------------+        
+                    |                      
+                    |                      
+                    v                      
+             +-----------------+        
+             | Write Project  |        
+             |      Plan       |        
+             +-----------------+        
+                    |                      
+                    |                      
+                    v                      
+ +----------------+ +---------------+   
+ | Read Quality   | | DNA Assembly  |   
+ |    Control     | |               |   
+ +----------------+ +---------------+   
+                    |                      
+                    |                      
+                    v                      
+           +------------------+          
+           | Assembly         |          
+           |   Evaluation     |          
+           +------------------+          
+                    |                      
+                    |                      
+                    v                      
+             +-------------+             
+             |  Annotations |             
+             +-------------+             
+                    |                      
+                    |                      
+                    v                      
+             +------------+              
+             |   Aligner  |              
+             +------------+              
+                    |                      
+                    |                      
+                    v                      
+ +----------------+ +----------------+  
+ | Differential   | | Differential   |  
+ |   Expression   | |   Expression   |  
+ |      (1)       | |      (2)       |  
+ +----------------+ +----------------+  
+                    |                      
+                    |                      
+                    v                      
+             +----------+                
+             | Work on  |                
+             |  Github  |                
+             +----------+                
+                    |                      
+                    |                      
+                    v                      
+        +----------------------+         
+        | Prepare Slide Show   |         
+        |  for Presentation    |         
+        +----------------------+         
 
 # Data management plan
