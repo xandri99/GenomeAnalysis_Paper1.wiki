@@ -6,10 +6,10 @@ This paper is focused on understanding the factors that contribute to the fitnes
 In order to achieve our goals, we will perform the following analysis, with the specified softwares:
 
 1. RNA-seq analysis:
-  * Preprocessing: trimming and quality control (before and after) of raw RNA-seq reads (FastQC and Trimmomatic)
-  * Genome Assembly to reference genome (Spades and Canu)
-  * Structural and functional Annotations (sequencesProkka)
-  * Differential expression analysis (Htseq and DESeq2)
+>  * Preprocessing: trimming and quality control (before and after) of raw RNA-seq reads (FastQC and Trimmomatic)
+>  * Genome Assembly to reference genome (Spades and Canu)
+>  * Structural and functional Annotations (sequencesProkka)
+>  * Differential expression analysis (Htseq and DESeq2)
 
 2. Tn-seq analysis:
   * Preprocessing: trimming and quality control (before and after) of raw Tn-seq reads (FastQC and Trimmomatic)
