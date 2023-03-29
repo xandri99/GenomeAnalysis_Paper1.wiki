@@ -42,8 +42,12 @@ of the is paper focuses on understanding the factors that contribute to the fitn
 # Data management plan
 
 
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
+```bash
+project_directory/
+│
+├── raw_data/
+│   ├── RNA-seq/
+│   │   ├── sample_1.fastq.gz
+│   │   ├── sample_2.fastq.gz
+│   │   └── ...
 ```
