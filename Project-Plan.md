@@ -16,78 +16,16 @@
 | ------ | -------- | ----------------------- | --------------------------------- | -------------- | -------------- | -------- |
 | 23/03  | 23/03    | Seminar                 | -                                 | -              | 2h             | Completed|
 | 25/03  | 29/03    | Write Project Plan      | -                                 | -              | 5h             | On-going |
-| 28/03  | -        | Read Quality Control    | ?                                 | FastQC         | 10min          | Pending  |
-| 30/03  | -        | Reads Preprocessing     | ?                                 | Trimmomatic    | 50min          | Pending  |
-| 4/04   | -        | DNA Assembly            | ?                                 | Spades & Canu  | 6.5h           | Pending  |
-| 7/04   | -        | Assembly Evaluation     | Data from the Assembles done      | Quast          | 15min          | Pending  |
-| 10/04  | -        | Annotations             | Using the Assembly Data           | Prokka         | 5min           | Pending  |
-| 14/04  | -        | Aligner                 | ?                                 | BWA            | 45min          | pending  |
-| 18/04  | -        | Differential Expression | ?                                 | Htseq          | 7h             | Pending  |
-| 24/04  | -        | Differential Expression | ?                                 | Deseq2         | unknown        | Pending  |
-| 30/04  | 17/05    | Work on Github          | -                                 | Github         | 10h            | On-going |
-| 10/05  | 17/05    | Prepare Slide Show      | All data                          | Google Slides  | 3h             | Pending  |
-
-
-
-
-┌────────────────────┐
-│     Seminar        │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│ Write Project Plan │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│ Read Quality Control│
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│Reads Preprocessing │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│    DNA Assembly    │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│ Assembly Evaluation│
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│    Annotations     │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│      Aligner       │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│Differential Expression (Htseq) │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│Differential Expression (Deseq2)│
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│   Work on Github   │
-└────────────────────┘
-          │
-          ▼
-┌────────────────────┐
-│ Prepare Slide Show │
-└────────────────────┘
+| 28/03  | -        | Read Quality Control    | Illumina                          | FastQC         | 10min          | Pending  |
+| 30/03  | -        | Reads Preprocessing     | Illumina                          | Trimmomatic    | 50min          | Pending  |
+| 4/04   | -        | DNA Assembly            | Illumina & PacBio                 | Spades & Canu  | 6.5h           | Pending  |
+| 7/04   | -        | Assembly Evaluation     | Data from the Assembly            | Quast          | 15min          | Pending  |
+| 10/04  | -        | Annotations             | Data from the Assembly            | sequencesProkka| 5min           | Pending  |
+| 14/04  | -        | Aligner                 | DNA & bacterial RNA               | BWA            | 45min          | pending  |
+| 18/04  | -        | Differential Expression | Count features                    | Htseq          | 7h             | Pending  |
+| 24/04  | -        | Differential Expression | Comparison                        | Deseq2         | unknown        | Pending  |
+| 30/04  | 17/05    | Work on Github          | All data from the experiments     | Github         | 10h            | On-going |
+| 10/05  | 17/05    | Prepare Slide Show      | All relevant data                 | Google Slides  | 3h             | Pending  |
 
 
 
