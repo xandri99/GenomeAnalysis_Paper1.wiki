@@ -17,7 +17,7 @@
 | 23/03  | 23/03    | Seminar                 | -                                 | -              | 2h             | Completed|
 | 25/03  | 29/03    | Write Project Plan      | -                                 | -              | 5h             | On-going |
 | 28/03  | -        | Read Quality Control    | Illumina                          | FastQC         | 10min          | Pending  |
-| 30/03  | -        | Reads Preprocessing     | Illumina                          | Trimmomatic    | 50min          | Pending  |
+| 30/03  | -        | Reads Preprocessing + quality check     | Illumina                          | Trimmomatic    | 50min          | Pending  |
 | 4/04   | -        | DNA Assembly            | Illumina & PacBio                 | Spades & Canu  | 6.5h           | Pending  |
 | 7/04   | -        | Assembly Evaluation     | Data from the Assembly            | Quast          | 15min          | Pending  |
 | 10/04  | -        | Annotations             | Data from the Assembly            | sequencesProkka| 5min           | Pending  |
