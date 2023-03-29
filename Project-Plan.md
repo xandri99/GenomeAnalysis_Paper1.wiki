@@ -27,7 +27,7 @@ In order to achieve our goals, we will perform the following analysis, with the 
 
 # Analysis & Schedule
 
-| Day    | Deadline | Process                              | Data Used                          | Software        | Estimated Time | Status            |
+| Day    | Deadline | Process                              | Data Used                          | Software        | Time           | Status            |
 | ------ | -------- | -----------------------------------  | ---------------------------------- | --------------- | -------------- | ----------------- |
 | 23/03  | 23/03    | Seminar                              | -                                  | -               | 2h             | &check;  Completed|
 | 25/03  | 29/03    | Write Project Plan                   | -                                  | -               | 5h             | On-going          |
