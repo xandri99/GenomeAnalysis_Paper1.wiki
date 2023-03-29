@@ -66,7 +66,7 @@ project_directory/
 │ ├── 06_comparison/
 │ └── README.md
 │
-├── data/
+├── raw_data/
 │ ├── genomics_data/
 │ │ ├── Illumina/
 │ │ │ └── ...
