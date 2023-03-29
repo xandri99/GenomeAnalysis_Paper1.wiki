@@ -29,7 +29,7 @@ In order to achieve our goals, we will perform the following analysis, with the 
 
 | Day    | Deadline | Process                              | Data Used                          | Software        | Estimated Time | Status            |
 | ------ | -------- | -----------------------------------  | ---------------------------------- | --------------- | -------------- | ----------------- |
-| 23/03  | 23/03    | Seminar                              | -                                  | -               | 2h             | &check;Completed|
+| 23/03  | 23/03    | Seminar                              | -                                  | -               | 2h             | &check; Completed|
 | 25/03  | 29/03    | Write Project Plan                   | -                                  | -               | 5h             | On-going          |
 | 28/03  | 13/04    | Read Quality Control                 | Illumina                           | FastQC          | 10min          | Pending           |
 | 30/03  | 13/04    | Reads Preprocessing + quality check  | Illumina                           | Trimmomatic     | 50min          | Pending           |
