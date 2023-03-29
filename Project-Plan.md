@@ -1,11 +1,25 @@
 # Overview of the Project
 
 The aim of our project is to replicate the analysis described by the paper "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum".
-of the is paper focuses on understanding the factors that contribute to the fitness of vancomycin-resistant Enterococcus faecium (VREfm) in human serum. VREfm is a major cause of nosocomial infections and poses significant challenges due to its antibiotic resistance. The authors employ a combination of RNA sequencing (RNA-seq) and transposon sequencing (Tn-seq) approaches to uncover the genetic elements responsible for VREfm's ability to survive in human serum.
+This paper is focused on understanding the factors that contribute to the fitness of _Enterococcus faecium_ in human serum. This is a major cause of nosocomial infections and poses significant challenges due to acquired resistance to multiple antibiotics. The authors employ a combination of RNA sequencing (RNA-seq) and transposon sequencing (Tn-seq) approaches to identify genes that contribute to growth of _E. faecium_ in human serum.
 
-## What is the aim of your project? What question(s) do you want to answer with your research?
+In order to achieve our goals, we will perform the following analysis, with the specified softwares:
 
-## What type of analyses will you perform in order to answer these questions? And in which order? Which software will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?
+1. RNA-seq analysis:
+  * Preprocessing: trimming and quality control (before and after) of raw RNA-seq reads (FastQC and Trimmomatic)
+  * Genome Assembly to reference genome (Spades and Canu)
+  * Structural and functional Annotations (sequencesProkka)
+  * Differential expression analysis (Htseq and DESeq2)
+
+2. Tn-seq analysis:
+  * Preprocessing: trimming and quality control (before and after) of raw Tn-seq reads (FastQC and Trimmomatic)
+  * Genome Assembly to reference genome (Spades and Canu)
+  * Structural and functional Annotations (sequencesProkka)
+  * Differential expression analysis (Htseq and DESeq2)
+
+3. Integration of RNA-seq and Tn-seq data:
+  * Comparison of Differential expression analysis (expressed genes and essential genes)
+
 
 
 
