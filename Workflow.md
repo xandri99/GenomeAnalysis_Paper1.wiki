@@ -1,7 +1,6 @@
-# Explanation step by step of all the done stuff:
-## 1. Reads preprocessing: trimming + quality check (before and after)
+# 1. Preprocessing
 
-### 1.1. First Quality Control 
+## 1.1. Pre-Trimming Quality Control 
 Run the Bash file `qualityControlPre_bash.sh`. The bash command is 
 ```bash
 #!/bin/bash -l
@@ -31,5 +30,9 @@ fastqc -o ${OUTPUT_DIR} ${INPUT_DIR}/*
 ```
 
 
+## 1.2. Trimming
 
-- [ ] Genome assembly with PacBio reads.
+
+
+
+## 1.3. Post-Trimming Quality Control 
