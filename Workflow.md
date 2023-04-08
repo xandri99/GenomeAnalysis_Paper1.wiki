@@ -68,3 +68,4 @@ trimmomatic PE -threads 2 ${INPUT_DIR}/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
 
 
 ## 1.3. Post-Trimming Quality Control 
+The same as in 1.1., but the input now is the trimmed data.
