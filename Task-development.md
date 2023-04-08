@@ -9,14 +9,14 @@
 
 
 
-### Explanation step by step of all the done stuff:
-#### Basic analysis:
-- [ ] Reads preprocessing: trimming + quality check (before and after)
+# Explanation step by step of all the done stuff:
+## Reads preprocessing: trimming + quality check (before and after)
 
-1. 1st quality control 
+### 1st quality control 
 > 1.1. Run the Bash file `qualityControlPre_bash.sh`
-The bash command is 
-´´´bash
+
+> > The bash command is 
+```bash
 #!/bin/bash -l
 #SBATCH -A uppmax2023-2-8
 #SBATCH -M snowy
