@@ -1,21 +1,8 @@
-## Useful commands:
-* sbatch name.sh
-* squeue -M snowy -u xandri
+# Explanation step by step of all the done stuff:
+## 1. Reads preprocessing: trimming + quality check (before and after)
 
-
-
-***
-
-
-
-
-## Explanation step by step of all the done stuff:
-### Reads preprocessing: trimming + quality check (before and after)
-
-#### 1st quality control 
-> 1.1. Run the Bash file `qualityControlPre_bash.sh`
-
-> > The bash command is 
+### 1.1. First Quality Control 
+Run the Bash file `qualityControlPre_bash.sh`. The bash command is 
 ```bash
 #!/bin/bash -l
 #SBATCH -A uppmax2023-2-8
