@@ -5,8 +5,9 @@ Wiki Main
 * mv * ../    move all elements to parent folder
 
 
-
-* run the illumina with nanopore with spades as an extra quest for grade 4
+### IMPORTANT:
+* Genome assambly with spades is optional (grade 4). It should be done with the untrimmed illumina data (the one that they gave us). Said by teacher.
+* Maybe run with both illumina and nanopore at the same time? not sure, yasemine mentioned so.
 
 
 
