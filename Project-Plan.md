@@ -8,14 +8,8 @@ In order to achieve our goals, we will perform the following analysis, with the 
 1. RNA-seq analysis:
 >   - [x] Preprocessing: trimming and quality control (before and after) of raw RNA-seq reads (FastQC and Trimmomatic)
 >   - [x] Genome Assembly to reference genome with Spades
->   - [ ] Genome Assembly to reference genome with Canu
->   - [ ] Structural and functional Annotations (sequencesProkka)
->   - [ ] Differential expression analysis (Htseq and DESeq2)
-
-2. Tn-seq analysis:
->   - [ ] Preprocessing: trimming and quality control (before and after) of raw Tn-seq reads (FastQC and Trimmomatic)
->   - [ ] Genome Assembly to reference genome (Spades and Canu)
->   - [ ] Structural and functional Annotations (sequencesProkka)
+>   - [x] Genome Assembly to reference genome with Canu
+>   - [x] Structural and functional Annotations (sequencesProkka)
 >   - [ ] Differential expression analysis (Htseq and DESeq2)
 
 3. Integration of RNA-seq and Tn-seq data:
