@@ -48,3 +48,34 @@ Ee can perform a brief analysis of the results obtained from the CANU and SPADES
 ![canu_assembly_mummerplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/20e0fe59-0ce7-4660-9ecd-9243afa202f0)
 
 
+<br />
+<br />
+
+
+# 4. Structural and Functional Annotation with Prokka
+
+| Organism                          | Enterococcus species strain |
+|-----------------------------------|-----------------------------|
+| Contigs                           | 9                           |
+| Bases                             | 3,135,573                   |
+| CDS                               | 3,118                       |
+| rRNA                              | 18                          |
+| tRNA                              | 70                          |
+| tmRNA                             | 1                           |
+
+
+
+| Index | Contig ID      | End Position |
+| ----- | -------------- | ------------ |
+| 1     | tig00000001    | 2763567      |
+| 2     | tig00000002    | 216001       |
+| 3     | tig00000003    | 28874        |
+| 4     | tig00000004    | 14735        |
+| 5     | tig00000005    | 40014        |
+| 6     | tig00000006    | 15016        |
+| 7     | tig00000007    | 16045        |
+| 8     | tig00000008    | 24837        |
+| 9     | tig00000009    | 16484        |
+
+
+
