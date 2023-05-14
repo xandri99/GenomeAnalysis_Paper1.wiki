@@ -1,10 +1,10 @@
-This guide provides a walk-through of the software instructions used in the Genome Analysis project.
+This guide offers a step-by-step walkthrough of the software instructions employed in this Genome Analysis project.
 <br />
 
 # 1. Preprocessing
 
 ## 1.1. Pre-Trimming Quality Control 
-FastQC aims to provide a simple way to do some quality control checks on raw sequence data coming from high throughput sequencing pipelines. It provides a modular set of analyses which you can use to give a quick impression of whether your data has any problems of which you should be aware before doing any further analysis.
+FastQC the tool of choice for initial quality control. It provides a quick and easy way to check raw sequence data from high throughput sequencing pipelines, helping us identify potential issues before further analysis.
 
 The code used to perform this task can be found in the bash file [`qualityControlPre_bash.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/01_preprocessing/QCpost_bash.sh). The command used is:
 
@@ -15,7 +15,7 @@ fastqc -o ${OUTPUT_DIR} ${INPUT_DIR}/*
 <br />
 
 ## 1.2. Trimming
-Trimmomatic is a tool that performs a variety of useful trimming tasks for illumina paired-end and single ended data. The selection of trimming steps and their associated parameters are supplied on the command line.
+We use Trimmomatic for trimming tasks. It's a flexible tool that works with Illumina paired-end and single-ended data, allowing us to specify trimming steps and parameters via the command line.
 
 The code used to perform this task can be found in the bash file [`trimm_bash.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/01_preprocessing/trimm_bash.sh). The command used is:
 
@@ -29,7 +29,7 @@ trimmomatic PE -threads 2 ${INPUT_DIR}/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
 <br />
 
 ## 1.3. Post-Trimming Quality Control 
-The same as in 1.1., but the input now is the trimmed data, after getting trimmed by trimmomatic.
+After trimming with Trimmomatic, we run another round of quality control on the trimmed data, again using FastQC. The same as in 1.1., but the input now is the trimmed data, after getting trimmed by trimmomatic.
 
 
 
@@ -38,11 +38,11 @@ The same as in 1.1., but the input now is the trimmed data, after getting trimme
 <br />
 
 # 2. Genome Assembly
-Sequence assembly refers to aligning and merging fragments from a longer DNA sequence in order to reconstruct the original sequence. This is needed as DNA sequencing technology might not be able to 'read' whole genomes in one go, but rather reads small pieces of between 20 and 30,000 bases, depending on the technology used. 
+Genome assembly is the process of aligning and merging DNA fragments to reconstruct the original sequence. This is necessary because DNA sequencing technology can only read small pieces of DNA at a time.
 
 ## 2.1. Genome Assembly with Canu
 
-CANU is a tool to assemble long reads from either PacBio or Oxford Nanopore, which have higher error rates than short reads from Illumina. 
+CANU is a tool for assembling long reads from PacBio or Oxford Nanopore, which typically have higher error rates than short reads from Illumina.
 
 The code used to perform this task can be found in the bash file [`Canu_bash.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/02_genome_assembly/Canu_bash.sh). The command used is:
 
