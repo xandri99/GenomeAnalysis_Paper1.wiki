@@ -79,3 +79,25 @@ Ee can perform a brief analysis of the results obtained from the CANU and SPADES
 
 
 
+<br />
+<br />
+
+# 7. Expression Analysis with DESeq2
+
+## Top 5 Genes##
+
+|                | baseMean          | log2FoldChange    | lfcSE             | stat              | pvalue | padj |
+| -------------- | ----------------- | ----------------- | ----------------- | ----------------- | ------ | ---- |
+| EFEADKAH_00044 | 6624.9896082817   | -2.33201132324496 | 0.0587728113117629 | -39.6784035202044 | 0      | 0    |
+| EFEADKAH_00096 | 7663.66677434536  | -3.84092202751619 | 0.0610938892068033 | -62.869168707113  | 0      | 0    |
+| EFEADKAH_00119 | 122604.928707169  | -3.09210199857637 | 0.0546852634244515 | -56.5436061736843 | 0      | 0    |
+| EFEADKAH_00124 | 56925.6006322234  | 2.80052597021614  | 0.0589248981976666 | 47.52703960254    | 0      | 0    |
+| EFEADKAH_00140 | 4867.05710330391  | -2.59579662370273 | 0.0659328451018512 | -39.3703111050769 | 0      | 0    |
+
+
+
+![histogram](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/45d9d9e1-6b82-4afc-9817-d12c5bdb7436)
+![MAplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/0cac3f9d-7db7-4bdb-b6df-92c5d39b001b)
+![heatmap](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/25525a61-8270-4558-88d0-381518921252)
+
+
