@@ -164,7 +164,7 @@ htseq-count --format=bam --i=locus_tag --type=CDS ${BAM_FILE} ${GFF_FILE} > ${OU
 <br />
 <br />
 
-# 6. Expression Analysis with DESeq2
+# 7. Expression Analysis with DESeq2
 
 DESeq2 is used for differential gene expression analysis based on the negative binomial distribution. We use R to implement a script that also provides all necessary plots.
 
