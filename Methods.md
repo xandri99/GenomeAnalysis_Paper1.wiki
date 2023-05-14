@@ -96,7 +96,7 @@ mummerplot -Q ${INPUT_DATA} -t png -p ${OUTPUT_DIR}/canu_assembly_mummerplot  ${
 <br />
 
 ## 3.3. Assembly Evaluation with BCFtools _—EXTRA—_
-BCFtools is a set of utilities that manipulate variant calls in the Variant Call Format (VCF) and its binary counterpart BCF. 
+BCFtools is a set of utilities that we use to manipulate variant calls in the Variant Call Format (VCF) and its binary counterpart BCF.
 
 The code used to perform this task can be found in the bash file [`bcftools_canu_ae.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/03_assembly_evaluation/bcftools_canu_ae.sh). The command used is:
 
@@ -109,7 +109,7 @@ The code used to perform this task can be found in the bash file [`bcftools_canu
 
 # 4. Structural and Functional Annotation with Prokka
 
-Prokka is a software tool to annotate bacterial, archaeal and viral genomes quickly and produce standards-compliant output files.
+Prokka is a software tool we use to rapidly annotate bacterial, archaeal, and viral genomes, producing standards-compliant output files.
 
 The code used to perform this task can be found in the bash file [`prokka_canu_annotation.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/04_annotation/prokka_canu_annotation.sh). The command used is:
 
@@ -124,7 +124,7 @@ prokka --genus Enterococcus ${INPUT_DATA} --outdir ${OUTPUT_DIR}
 
 # 5. RNA-Seq reads alignment against the assembled genome with BWA
 
-BWA is a software package for mapping low-divergent sequences against a large reference genome, such as the human genome. It consists of three algorithms: BWA-backtrack, BWA-SW and BWA-MEM. 
+BWA is a software package we use for mapping low-divergent sequences against a large reference genome. It consists of three algorithms: BWA-backtrack, BWA-SW, and BWA-MEM.
 
 The code used to perform this task can be found in the bash file [`bwa_canu_aligner_automatic.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/05_aligner/bwa_canu_aligner_automatic.sh). In this case, an automatic sbatch submitter was implemented to automatize the job, but the command used from BWA and samtools was:
 
@@ -140,7 +140,8 @@ samtools index ${OUTPUT_DIR}/trim_paired_${file}_aligned.bam
 
 # 6. Comparative Genomics with HTSeq
 
-TSeq is a tool for the analysis of high-throughput sequencing data. 
+HTSeq is a tool we use for the analysis of high-throughput sequencing data.
+
 
 The code used to perform this task can be found in the bash file [`htseq_canu_comparative_automatic.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/06_comparative_genomics/htseq_canu_comparative_automatic.sh). In this case, an automatic sbatch submitter was implemented to automatize the job, but the command used from HTSeq was:
 
@@ -158,7 +159,7 @@ htseq-count --format=bam --i=locus_tag --type=CDS ${BAM_FILE} ${GFF_FILE} > ${OU
 
 # 6. Expression Analysis with DESeq2
 
-Differential gene expression analysis based on the negative binomial distribution.
+DESeq2 is used for differential gene expression analysis based on the negative binomial distribution. We use R to implement a script that also provides all necessary plots.
 
 The code used to perform this task can be found in the bash file [`htseq_canu_comparative_automatic.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/06_comparative_genomics/htseq_canu_comparative_automatic.sh). In this case, we used R to implement a script that could also provide all necessary plots.
 
