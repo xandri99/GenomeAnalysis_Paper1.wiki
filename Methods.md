@@ -130,7 +130,8 @@ The code used to perform this task can be found in the bash file [`bwa_canu_alig
 
 ```bash
 bwa mem ${REFERENCE_DATA} ${READ1} ${READ2} | samtools view -b | samtools sort -o ${OUTPUT_DIR}/trim_paired_${file}_aligned.bam
-samtools index ${OUTPUT_DIR}/trim_paired_${file}_aligned.bam```
+samtools index ${OUTPUT_DIR}/trim_paired_${file}_aligned.bam
+```
 
 
 
