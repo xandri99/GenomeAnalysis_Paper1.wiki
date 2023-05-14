@@ -81,6 +81,13 @@ quast.py ${INPUT_DATA} -r ${REFERENCE_GENOME} -o ${OUTPUT_DIR}
 
 ```
 
+For Spades assembly, the code used to perform this task can be found in the bash file [`quast_spades_ae.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/03_assembly_evaluation/quast_spades_ae.sh). The command used is:
+
+```bash
+quast.py ${INPUT_DATA} -r ${REFERENCE_GENOME} -o ${OUTPUT_DIR} 
+
+```
+
 <br />
 
 ## 3.2. Assembly Evaluation with MUMmer _—EXTRA—_
