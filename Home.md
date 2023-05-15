@@ -8,4 +8,3 @@
 
 # to do
 * Fix Spades assembly
-* Questions
