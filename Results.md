@@ -2,6 +2,14 @@
 
 ##  Pre-Trimming and Post-Trimming Quality Control 
 
+Trimmomatic tool is widely used for read trimming in next-generation sequencing (NGS) data processing. It can effectively remove adapters and improve the quality of the reads by eliminating low-quality bases from either end of the reads. This process is critical for the accuracy of downstream bioinformatics analyses such as mapping, variant calling, and other NGS data analyses. Moreover, the SLIDINGWINDOW, LEADING, and TRAILING parameters are highly adjustable, allowing users to balance the trade-off between read length and quality based on their specific needs.
+
+We used this tool to preproces the Illumina read sequences, which underwent a trimming process, resulting in variations in their lengths. 
+The pre-quality check results indicated a high quality of the sequences with an absence of any adapters. Following the Trimmomatic operation, the quality of the reads remained consistent in the post-trimming analysis. 
+
+We don't observe the results that would usually be expected, which can potentially indicate that the data was already trimmed, so this whole process was unnecessary.
+
+
 |                  | Read File 1                                                                                     | Read File 2                                                                                    |
 | ---------------- | ---------------------------------------------------------------- | -------------------------------------------------------------- |
 | Before Trimming  | ![Pre-1](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/ccb2f470-9c67-4b33-9ace-b26975bf8745) | ![Pre-2](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/6237c0f2-572d-42e7-bcaf-36ae12eb086c) |
