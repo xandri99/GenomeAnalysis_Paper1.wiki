@@ -2,7 +2,6 @@
 
 ##  Pre-Trimming and Post-Trimming Quality Control 
 
-Trimmomatic tool is widely used for read trimming in next-generation sequencing (NGS) data processing. It can effectively remove adapters and improve the quality of the reads by eliminating low-quality bases from either end of the reads. This process is critical for the accuracy of downstream bioinformatics analyses such as mapping, variant calling, and other NGS data analyses. Moreover, the SLIDINGWINDOW, LEADING, and TRAILING parameters are highly adjustable, allowing users to balance the trade-off between read length and quality based on their specific needs.
 
 We used this tool to preproces the Illumina read sequences, which underwent a trimming process, resulting in variations in their lengths. 
 The pre-quality check results indicated a high quality of the sequences with an absence of any adapters. Following the Trimmomatic operation, the quality of the reads remained consistent in the post-trimming analysis. 
@@ -51,7 +50,14 @@ Ee can perform a brief analysis of the results obtained from the CANU and SPADES
 * **Misassemblies**: The number of misassemblies indicates the presence of structural errors or rearrangements in the assembly. CANU reported 188 misassemblies, while SPADES had 65 misassemblies. This suggests that SPADES had a lower number of structural errors in the assembly compared to CANU.
 * **Contig Statistics**: CANU produced a smaller number of contigs (9) compared to SPADES (203). Additionally, CANU generated a single contig with the largest size of 2,763,567 base pairs, while SPADES had a largest contig size of 114,283 base pairs. This suggests that CANU produced a more contiguous assembly with fewer contigs and larger contig sizes.
 
+
+The Genome Fraction, which was higher in the CANU assembly, suggests that CANU was able to capture a larger portion of the organism's genomic information. This could potentially lead to a more comprehensive understanding of the organism's genetic makeup, including the identification of more genes and genomic features.
+
 ## Assembly Evaluation with MUMmer
+
+A MUMmerplot is a graphical representation of synteny, or the conservation of blocks of order within two sets of chromosomes that are being compared. 
+The lines or dots that form a diagonal from the bottom left to the top right of the plot represent regions of the genome that are conserved between the two species being compared. The length and density of these lines can give you an idea of how much of the genome is conserved. Any lines or dots that deviate from the main diagonal represent genomic rearrangements.
+
 
 ![canu_assembly_mummerplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/20e0fe59-0ce7-4660-9ecd-9243afa202f0)
 
