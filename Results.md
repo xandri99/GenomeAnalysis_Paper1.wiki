@@ -53,10 +53,10 @@ Ee can perform a brief analysis of the results obtained from the CANU and SPADES
 
 The Genome Fraction, which was higher in the CANU assembly, suggests that CANU was able to capture a larger portion of the organism's genomic information. This could potentially lead to a more comprehensive understanding of the organism's genetic makeup, including the identification of more genes and genomic features.
 
-## Assembly Evaluation with MUMmer
+## Synteny with MUMmer
 
 A MUMmerplot is a graphical representation of synteny, or the conservation of blocks of order within two sets of chromosomes that are being compared. 
-The lines or dots that form a diagonal from the bottom left to the top right of the plot represent regions of the genome that are conserved between the two species being compared. The length and density of these lines can give you an idea of how much of the genome is conserved. Any lines or dots that deviate from the main diagonal represent genomic rearrangements.
+The lines or dots that form a diagonal from the bottom left to the top right of the plot represent regions of the genome that are conserved between the two species being compared. The length and density of these lines can give an idea of how much of the genome is conserved. Any lines or dots that deviate from the main diagonal represent genomic rearrangements.
 
 
 ![canu_assembly_mummerplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/20e0fe59-0ce7-4660-9ecd-9243afa202f0)
@@ -96,7 +96,7 @@ The lines or dots that form a diagonal from the bottom left to the top right of 
 <br />
 <br />
 
-# 7. Expression Analysis with DESeq2
+# 7. Expression Analysis
 
 
 ## Top 5 Genes
