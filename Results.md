@@ -99,15 +99,31 @@ The lines or dots that form a diagonal from the bottom left to the top right of 
 # 7. Expression Analysis
 
 
-## Top 5 Genes
+## Top 20 Genes
 
-| Gene |      ID          | baseMean          | log2FoldChange    | lfcSE             |
-| ------- | -------------- | ----------------- | ----------------- | ----------------- |
-|hypothetical protein| EFEADKAH_00044 | 6624.9896082817   | -2.33201132324496 | 0.0587728113117629 |
-| yfiY | EFEADKAH_00096 | 7663.66677434536  | -3.84092202751619 | 0.0610938892068033 |
-| argS | EFEADKAH_00119 | 122604.928707169  | -3.09210199857637 | 0.0546852634244515 |
-|rpsB | EFEADKAH_00124 | 56925.6006322234  | 2.80052597021614  | 0.0589248981976666 |
-| xpkA_1| EFEADKAH_00140 | 4867.05710330391  | -2.59579662370273 | 0.0659328451018512 |
+
+| Index | ID             | baseMean    | log2FoldChange | lfcSE          | stat         | pvalue         | padj             | Gene        | Gene Product                               |
+|-------|----------------|-------------|----------------|----------------|--------------|----------------|------------------|-------------|--------------------------------------------|
+| 1     | EFEADKAH_00588 | 9239.81256  | -9.54317279    | 0.173280977    | -55.0734013  | 0              | 0                | purS        | Phosphoribosylformylglycinamidine synthase subunit PurS |
+| 2     | EFEADKAH_00587 | 35774.25671 | -9.18217937    | 0.470474202    | -19.5168605  | 7.8942302e-85  | 3.7977648e-84    | purQ        | Phosphoribosylformylglycinamidine synthase subunit PurQ |
+| 3     | EFEADKAH_00589 | 37634.01975 | -9.02175404    | 0.391965032    | -23.0167318  | 3.1695578e-117 | 1.9494069e-116   | purC        | Phosphoribosylaminoimidazole-succinocarboxamide synthase |
+| 4     | EFEADKAH_00586 | 110992.6824 | -8.95104646    | 0.445166917    | -20.1071691  | 6.3866376e-90  | 3.2049694e-89    | purL        | Phosphoribosylformylglycinamidine synthase subunit PurL |
+| 5     | EFEADKAH_00585 | 51826.23057 | -8.83557518    | 0.345998931    | -25.5364233  | 7.7707769e-144 | 5.5721258e-143   | purF        | Amidophosphoribosyltransferase              |
+| 6     | EFEADKAH_00584 | 45692.71385 | -8.43969982    | 0.254574739    | -33.1521496  | 5.2734674e-241 | 6.2824852e-240   | purM        | Phosphoribosylformylglycinamidine cyclo-ligase |
+| 7     | EFEADKAH_00582 | 66359.4666  | -8.36790126    | 0.294896239    | -28.3757477  | 4.0287988e-177 | 3.5132984e-176   | purH        | Bifunctional purine biosynthesis protein PurH |
+| 8     | EFEADKAH_00581 | 74084.25611 | -8.26160989    | 0.275924118    | -29.9416011  | 5.6597019e-197 | 5.5068354e-196   | purD        | Phosphoribosylamine--glycine ligase           |
+| 9     | EFEADKAH_00583 | 16485.92399 | -8.21193647    | 0.288380248    | -28.4760712  | 2.3180992e-178 | 2.0332082e-177   | purN        | Phosphoribosylglycinamide formyltransferase   |
+| 10    | EFEADKAH_00528 | 28098.14441 | -7.78278839    | 0.093187596    | -83.5174281  | 0              | 0                | - | hypothetical protein|
+| 11    | EFEADKAH_00313 | 7252.74784  | -7.57164935    | 0.122287526    | -61.9167761  | 0              | 0                | gspA_1      | General stress protein A                    |
+| 12    | EFEADKAH_00310 | 7549.0671   | -7.54921572    | 0.110931744    | -68.0527992  | 0              | 0                | gspA_1      | General stress protein A                    |
+| 13    | EFEADKAH_02156 | 7297.95726  | -7.49418055    | 0.22997356     | -32.5871398  | 6.2391043e-233 | 7.3176471e-232   | celB        | PTS system cellobiose-specific EIIC component |
+| 14    | EFEADKAH_00311 | 4994.79368  | -7.42217716    | 0.127391425    | -58.2627689  | 0              | 0                | gspA_2      | General stress protein A                    |
+| 15    | EFEADKAH_02307 | 147448.4692 | -7.34183088    | 0.091014959    | -80.6662     | 0              | 0                | dppE        | Dipeptide-binding protein DppE              |
+| 16    | EFEADKAH_00314 | 20017.99263 | -7.33296132    | 0.20594496     | -35.6064131  | 1.1147592e-277 | 1.5544983e-276   | yghA        | putative oxidoreductase YghA                 |
+| 17    | EFEADKAH_02309 | 13785.4676  | -7.19212335    | 0.087267112    | -82.4150493  | 0              | 0                | oppB        | Oligopeptide transport system permease protein OppB |
+| 18    | EFEADKAH_00663 | 7804.76964  | -6.99930094    | 0.104482618    | -66.990099   | 0              | 0                | folT_1      | Folate transporter FolT                     |
+| 19    | EFEADKAH_02207 | 67.00543    | -6.72842591    | 0.755978158    | -8.90029141  | 5.5700253e-19  | 1.2169600e-18    | - | hypothetical protein|
+| 20    | EFEADKAH_00939 | 316.98394   | -6.72167153    | 0.354720328    | -18.9492144  | 4.4822497e-80  | 2.0930999e-79    | - | hypothetical protein|
 
 
 
