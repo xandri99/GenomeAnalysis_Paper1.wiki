@@ -48,7 +48,7 @@ Some key observations on the obtained results are:
 
 * **Genome Fraction**: CANU achieved a genome fraction of 85.21%, while SPADES achieved a slightly lower value of 81.635%. This indicates that CANU produced a higher coverage of the genome compared to SPADES.
 * **Misassemblies**: The number of misassemblies indicates the presence of structural errors or rearrangements in the assembly. CANU reported 188 misassemblies, while SPADES had 65 misassemblies. This suggests that SPADES had a lower number of structural errors in the assembly compared to CANU.
-* **Contig Statistics**: CANU produced a smaller number of contigs (9) compared to SPADES (203). Additionally, CANU generated a single contig with the largest size of 2,763,567 base pairs, while SPADES had a largest contig size of 114,283 base pairs. This suggests that CANU produced a more contiguous assembly with fewer contigs and larger contig sizes.
+* **Contig Statistics**: CANU produced a smaller number of contigs, only 9, compared to SPADES producing 203. Additionally, CANU generated a single contig with the largest size of 2,763,567 base pairs, while SPADES had a largest contig size of 114,283 base pairs.
 
 
 The Genome Fraction, which was higher in the CANU assembly, suggests that CANU was able to capture a larger portion of the organism's genomic information. This could potentially lead to a more comprehensive understanding of the organism's genetic makeup, including the identification of more genes and genomic features.
