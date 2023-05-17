@@ -44,7 +44,7 @@ We don't observe the results that would usually be expected, which can potential
 | Total length (>= 10000 bp)    |    3135573     |    2527261     |
 | Total length (>= 50000 bp)    |    2979568     |    1407167     |
 
-Ee can perform a brief analysis of the results obtained from the CANU and SPADES genome assembly methods. Here are some key observations:
+Some key observations on the obtained results are:
 
 * **Genome Fraction**: CANU achieved a genome fraction of 85.21%, while SPADES achieved a slightly lower value of 81.635%. This indicates that CANU produced a higher coverage of the genome compared to SPADES.
 * **Misassemblies**: The number of misassemblies indicates the presence of structural errors or rearrangements in the assembly. CANU reported 188 misassemblies, while SPADES had 65 misassemblies. This suggests that SPADES had a lower number of structural errors in the assembly compared to CANU.
