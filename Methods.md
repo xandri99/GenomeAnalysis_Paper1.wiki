@@ -4,7 +4,7 @@ This guide offers a step-by-step walkthrough of the software instructions employ
 # 1. Preprocessing
 
 ## 1.1. Pre-Trimming Quality Control 
-FastQC the tool of choice for initial quality control. It provides a quick and easy way to check raw sequence data from high throughput sequencing pipelines, helping us identify potential issues before further analysis.
+FastQC is the tool of choice for the initial quality control. It provides a quick and easy way to check raw sequence data from high throughput sequencing pipelines, helping us identify potential issues before further analysis.
 
 The code used to perform this task can be found in the bash file [`qualityControlPre_bash.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/01_preprocessing/QCpost_bash.sh). The command used is:
 
