@@ -155,8 +155,7 @@ file 8): twenty-nine genes were located on the chromosome and eight genes were p
 The main goal of this project was to replicate and try to achieve the same results as in the presented paper, and study the gene expression in Enterococcus faecium, a bacterium that can cause bloodstream infections in hospital patients, to identify genes that are differentially expressed when the bacterium is grown in human serum as compared to rich medium.
 
 
-The original paper's conclusions agree with the results displayed and commented on section 7. In the paper it is reported to have found that genes involved in carbohydrate metabolism and nucleotide biosynthesis are essential for the bacterium's growth in human serum, and that mutants lacking certain of these genes showed impaired growth and virulence.
-They also found that a gene cluster with a role in purine biosynthesis was among the most up-regulated genes in E. faecium E745 upon growth in serum, which aligns with our results, where the top 5 up-regulated genes are involved in purine biosynthesis.
+The original paper's conclusions agree with the results displayed and commented on section 7. In the paper it is reported to have found that a gene cluster with a role in purine biosynthesis was among the most up-regulated genes in E. faecium E745 upon growth in serum, which aligns with our results, where the top 5 up-regulated genes are involved in purine biosynthesis.
 
 Therefore, we can conclude that our replication of the paper was successful.
 
