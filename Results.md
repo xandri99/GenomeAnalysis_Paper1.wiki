@@ -19,7 +19,7 @@ We don't observe the results that would usually be expected, which can potential
 <br />
 
 
-# 3. Assembly Quality Evaluation
+# 2. Assembly Quality Evaluation
 
 ## Assembly Evaluation with Quast
 
@@ -53,7 +53,7 @@ Ee can perform a brief analysis of the results obtained from the CANU and SPADES
 
 The Genome Fraction, which was higher in the CANU assembly, suggests that CANU was able to capture a larger portion of the organism's genomic information. This could potentially lead to a more comprehensive understanding of the organism's genetic makeup, including the identification of more genes and genomic features.
 
-## Synteny with MUMmer
+## 3. Synteny with MUMmer
 
 A MUMmerplot is a graphical representation of synteny, or the conservation of blocks of order within two sets of chromosomes that are being compared. 
 The lines or dots that form a diagonal from the bottom left to the top right of the plot represent regions of the genome that are conserved between the two sequences being compared, in our case the assembly vs. the reference genome from NCBI. 
@@ -97,7 +97,7 @@ The length and density of these lines can give an idea of how much of the genome
 <br />
 <br />
 
-# 7. Expression Analysis
+# 5. Expression Analysis
 
 The top 5 both down-regulated and up-regulated can be observed in the following tables:
 
@@ -151,7 +151,7 @@ file 8): twenty-nine genes were located on the chromosome and eight genes were p
 
 
 
-# Conclusion
+# 6. Conclusion
 The main goal of this project was to replicate and try to achieve the same results as in the presented paper, and study the gene expression in Enterococcus faecium, a bacterium that can cause bloodstream infections in hospital patients, to identify genes that are differentially expressed when the bacterium is grown in human serum as compared to rich medium.
 
 
