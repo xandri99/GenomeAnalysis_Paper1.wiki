@@ -144,7 +144,7 @@ As it can be observed in this heat-map, 46 of the 50 included top genes are up-r
 <br />
 
 In the paper it is mentioned that "We identified 37 genes that significantly contributed to growth of E745 in human serum (Fig. 3 and Additional
-file 8): twenty-nine genes were located on the chromosome and eight genes were present on plasmids." We can not comment on the location, since the plasmid analysis was not perfomed in this project, but we can say that 
+file 8): twenty-nine genes were located on the chromosome and eight genes were present on plasmids." We can not comment on the location, since the plasmid analysis was not perfomed in this project.
 
 <br />
 <br />
