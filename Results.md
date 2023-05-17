@@ -134,9 +134,12 @@ Table with the top 20 genes with the highest log2FoldChange. 3 of this top genes
 All this 20 listed genes are up-regulated in the bacteria that grow in the serum, as it can be observed in this heat-map. If we study the heat-map, we can see that 46 of the 50 included genes are up-regulated, and only 4 are down-regulated.
 <br />
 
-A | B
-- | - 
- ![heatmap](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/edceb310-4295-4042-a091-a908f6292c1c) | ![MAplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/0cac3f9d-7db7-4bdb-b6df-92c5d39b001b)
+
+|Heat Map                                                                                     | MA plot                      |
+| ---------------------------------------------------------------- | -------------------------------------------------------------- |
+| ![heatmap](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/edceb310-4295-4042-a091-a908f6292c1c) | ![MAplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/0cac3f9d-7db7-4bdb-b6df-92c5d39b001b) |
+
+
 
 <br />
 
