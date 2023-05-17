@@ -58,12 +58,11 @@ canu -p pacbio -d ${OUTPUT_DIR} genomeSize=3.0m useGrid=true gridOptions="-A upp
 SPAdes is a genome assembly algorithm which was designed for single cell and multi-cells bacterial data sets. Therefore, it might not be suitable for large genomes projects.
 SPAdes works with Ion Torrent, PacBio, Oxford Nanopore, and Illumina paired-end, mate-pairs and single reads.
 
-The code used to perform this task can be found in the bash file [`Spades_Illumina_bash.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/02_genome_assembly/Spades_Illumina_bash.sh). The command used is:
+The code used to perform this task can be found in the bash file [`Spades_Illumina_Nanopore_bash.sh`](https://github.com/xandri99/GenomeAnalysis_Paper1/blob/main/code/02_genome_assembly/Spades_Illumina_Nanopore_bash.sh). The command used is:
 
 ```bash
 spades.py --threads 2 --pe1-1 ${INPUT_DATA}/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz --pe1-2 ${INPUT_DATA}/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz \
-          -o ${OUTPUT_DIR} 
-
+          --nanopore ${NANO_DATA}/E745_all.fasta.gz -o ${OUTPUT_DIR}
 ```
 
 <br />
