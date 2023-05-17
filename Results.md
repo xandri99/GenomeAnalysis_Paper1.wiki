@@ -99,7 +99,11 @@ The lines or dots that form a diagonal from the bottom left to the top right of 
 # 7. Expression Analysis
 
 
+
 ## Top 20 Genes
+
+
+Table with the top 20 genes with the highest log2FoldChange. 3 of this top genes have been annotated as hypothetical proteins.
 
 
 | Index | ID             | baseMean    | log2FoldChange | lfcSE          | stat         | pvalue         | padj             | Gene        | Gene Product                               |
@@ -125,10 +129,19 @@ The lines or dots that form a diagonal from the bottom left to the top right of 
 | 19    | EFEADKAH_02207 | 67.00543    | -6.72842591    | 0.755978158    | -8.90029141  | 5.5700253e-19  | 1.2169600e-18    | - | hypothetical protein|
 | 20    | EFEADKAH_00939 | 316.98394   | -6.72167153    | 0.354720328    | -18.9492144  | 4.4822497e-80  | 2.0930999e-79    | - | hypothetical protein|
 
+<br />
+
+All this 20 listed genes are up-regulated in the bacteria that grow in the serum, as it can be observed in this heat-map. If we study the heat-map, we can see that 46 of the 50 included genes are up-regulated, and only 4 are down-regulated.
+<br />
+ ![heatmap](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/edceb310-4295-4042-a091-a908f6292c1c)
+ | ![MAplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/0cac3f9d-7db7-4bdb-b6df-92c5d39b001b)
+
+<br />
+
+In the paper it is mentioned that "We identified 37 genes that significantly contributed to growth of E745 in human serum (Fig. 3 and Additional
+file 8): twenty-nine genes were located on the chromosome and eight genes were present on plasmids." We can not comment on the location, since the plasmid analysis was not perfomed in this project, but we can say that 
 
 
-![histogram](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/45d9d9e1-6b82-4afc-9817-d12c5bdb7436)
-![MAplot](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/0cac3f9d-7db7-4bdb-b6df-92c5d39b001b)
-![heatmap](https://github.com/xandri99/GenomeAnalysis_Paper1/assets/65783989/25525a61-8270-4558-88d0-381518921252)
+
 
 
