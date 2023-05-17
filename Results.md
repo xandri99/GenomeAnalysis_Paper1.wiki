@@ -51,12 +51,12 @@ Some key observations on the obtained results are:
 * **Contig Statistics**: CANU produced a smaller number of contigs, only 9, compared to SPADES producing 203. Additionally, CANU generated a single contig with the largest size of 2,763,567 base pairs, while SPADES had a largest contig size of 114,283 base pairs.
 
 
-The Genome Fraction, which was higher in the CANU assembly, suggests that CANU was able to capture a larger portion of the organism's genomic information. This could potentially lead to a more comprehensive understanding of the organism's genetic makeup, including the identification of more genes and genomic features.
+The Genome Fraction, which was higher in the CANU assembly, suggests that CANU was able to capture a larger portion of the organism's genome. This could potentially lead to a more comprehensive understanding of the organism's genetic makeup, including the identification of more genes and genomic features. Therefore, we can assume that Canu is providing a better assembly. 
 
 ## 3. Synteny with MUMmer
 
 A MUMmerplot is a graphical representation of synteny, or the conservation of blocks of order within two sets of chromosomes that are being compared. 
-The lines or dots that form a diagonal from the bottom left to the top right of the plot represent regions of the genome that are conserved between the two sequences being compared, in our case the assembly vs. the reference genome from NCBI. 
+The lines or dots that form a diagonal from the bottom left to the top right of the plot represent regions of the genome that are conserved between the two sequences being compared, in our case, the assembly vs. the reference genome from NCBI. 
 The length and density of these lines can give an idea of how much of the genome is conserved. Any lines or dots that deviate from the main diagonal represent genomic rearrangements. We can observe 4 very clear diagonals, 2 blue that represent inverse matches, and two red that represent forward aligned regions. 
 
 
