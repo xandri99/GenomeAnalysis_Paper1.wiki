@@ -119,8 +119,8 @@ The top 5 up-regulated genes are involved in purine biosynthesis. The up-regulat
 The top down-regulated genes appear to be involved in lactose metabolism and fatty acid synthesis. The down-regulation of these genes may indicate that these metabolic pathways are less crucial for the bacterium's survival in human serum.
 
 
-|     baseMean     | log2FoldChange |   lfcSE    |     stat     |     pvalue     |     padj     |Gene        | Gene Product                               |
-|------------------|----------------|------------|--------------|----------------|--------------|-------------|--------------------------------------------|
+| Index | ID             | baseMean    | log2FoldChange | lfcSE          | stat         | pvalue         | padj             | Gene        | Gene Product                               |
+|-------|----------------|-------------|----------------|----------------|--------------|----------------|------------------|-------------|--------------------------------------------|
 | EFEADKAH_01857   | 1652.86737328  | -6.19600818 | 0.158104215  | 39.1893926703  |       0      |lacS|Lactose permease|
 | EFEADKAH_00193   | 18080.6176181  | -6.07017405 | 0.101018557  | 60.0896929271  |       0      |lacC_1|Tagatose-6-phosphate kinase|
 | EFEADKAH_00839   | 28371.5583428  | -5.71050427 | 0.0873961558 | 65.3404513912  |       0      |acpA|Acyl carrier protein|
