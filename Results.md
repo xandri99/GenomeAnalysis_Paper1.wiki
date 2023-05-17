@@ -106,26 +106,26 @@ The top 5 both down-regulated and up-regulated can be observed in the following 
 The top 5 up-regulated genes are involved in purine biosynthesis. The up-regulation of these genes suggests that the bacterium has an increased need for purine bases when growing in human serum, potentially due to the need for rapid replication or repair of DNA.
 
 
-| Index | ID             | baseMean    | log2FoldChange | lfcSE          | stat         | pvalue         | padj             | Gene        | Gene Product                               |
-|-------|----------------|-------------|----------------|----------------|--------------|----------------|------------------|-------------|--------------------------------------------|
-| 1     | EFEADKAH_00588 | 9239.81256  | 9.54317279    | 0.173280977    | -55.0734013  | 0              | 0                | purS        | Phosphoribosylformylglycinamidine synthase subunit PurS |
-| 2     | EFEADKAH_00587 | 35774.25671 | 9.18217937    | 0.470474202    | -19.5168605  | 7.8942302e-85  | 3.7977648e-84    | purQ        | Phosphoribosylformylglycinamidine synthase subunit PurQ |
-| 3     | EFEADKAH_00589 | 37634.01975 | 9.02175404    | 0.391965032    | -23.0167318  | 3.1695578e-117 | 1.9494069e-116   | purC        | Phosphoribosylaminoimidazole-succinocarboxamide synthase |
-| 4     | EFEADKAH_00586 | 110992.6824 | 8.95104646    | 0.445166917    | -20.1071691  | 6.3866376e-90  | 3.2049694e-89    | purL        | Phosphoribosylformylglycinamidine synthase subunit PurL |
-| 5     | EFEADKAH_00585 | 51826.23057 | 8.83557518    | 0.345998931    | -25.5364233  | 7.7707769e-144 | 5.5721258e-143   | purF        | Amidophosphoribosyltransferase              |
+| Index | ID             | baseMean    | log2FoldChange | lfcSE          | stat         | pvalue         | Gene        | Gene Product                               |
+|-------|----------------|-------------|----------------|----------------|--------------|----------------|------------|--------------------------------------------|
+| 1     | EFEADKAH_00588 | 9239.81256  | 9.54317279    | 0.173280977    | -55.0734013  | 0              | purS        | Phosphoribosylformylglycinamidine synthase subunit PurS |
+| 2     | EFEADKAH_00587 | 35774.25671 | 9.18217937    | 0.470474202    | -19.5168605  | 7.8942302e-85  |  purQ        | Phosphoribosylformylglycinamidine synthase subunit PurQ |
+| 3     | EFEADKAH_00589 | 37634.01975 | 9.02175404    | 0.391965032    | -23.0167318  | 3.1695578e-117 |  purC        | Phosphoribosylaminoimidazole-succinocarboxamide synthase |
+| 4     | EFEADKAH_00586 | 110992.6824 | 8.95104646    | 0.445166917    | -20.1071691  | 6.3866376e-90  |  purL        | Phosphoribosylformylglycinamidine synthase subunit PurL |
+| 5     | EFEADKAH_00585 | 51826.23057 | 8.83557518    | 0.345998931    | -25.5364233  | 7.7707769e-144 |  purF        | Amidophosphoribosyltransferase              |
 
 
 ## Top 5 down-regulated Genes
 The top down-regulated genes appear to be involved in lactose metabolism and fatty acid synthesis. The down-regulation of these genes may indicate that these metabolic pathways are less crucial for the bacterium's survival in human serum.
 
 
-| Index | ID             | baseMean    | log2FoldChange | lfcSE          | stat         | pvalue         | padj             | Gene        | Gene Product                               |
-|-------|----------------|-------------|----------------|----------------|--------------|----------------|------------------|-------------|--------------------------------------------|
-| EFEADKAH_01857   | 1652.86737328  | -6.19600818 | 0.158104215  | 39.1893926703  |       0      |lacS|Lactose permease|
-| EFEADKAH_00193   | 18080.6176181  | -6.07017405 | 0.101018557  | 60.0896929271  |       0      |lacC_1|Tagatose-6-phosphate kinase|
-| EFEADKAH_00839   | 28371.5583428  | -5.71050427 | 0.0873961558 | 65.3404513912  |       0      |acpA|Acyl carrier protein|
-| EFEADKAH_00838   | 34568.3384612  | -5.67717732 | 0.0728777146 | 77.9000460012  |       0      |fabD|Malonyl CoA-acyl carrier protein transacylase|
-| EFEADKAH_01343   | 4.81878453     | -5.62729288 | 1.4813415956 | 3.79878138535 | 0.0001454093 |-|hypothetical protein|
+| Index | ID             | baseMean    | log2FoldChange | lfcSE          | stat         | pvalue         | Gene        | Gene Product                               |
+|-------|----------------|-------------|----------------|----------------|--------------|----------------|------------|--------------------------------------------|
+| 1     | EFEADKAH_01857   | 1652.86737328  | -6.19600818 | 0.158104215  | 39.1893926703  |       0      |lacS|Lactose permease|
+| 2     | EFEADKAH_00193   | 18080.6176181  | -6.07017405 | 0.101018557  | 60.0896929271  |       0      |lacC_1|Tagatose-6-phosphate kinase|
+| 3     | EFEADKAH_00839   | 28371.5583428  | -5.71050427 | 0.0873961558 | 65.3404513912  |       0      |acpA|Acyl carrier protein|
+| 4     | EFEADKAH_00838   | 34568.3384612  | -5.67717732 | 0.0728777146 | 77.9000460012  |       0      |fabD|Malonyl CoA-acyl carrier protein transacylase|
+| 5     | EFEADKAH_01343   | 4.81878453     | -5.62729288 | 1.4813415956 | 3.79878138535 | 0.0001454093 |-|hypothetical protein|
 
 
 
